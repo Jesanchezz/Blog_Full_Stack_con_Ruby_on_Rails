@@ -1,0 +1,135 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background-color: #cfe1f4;
+  color: #212529;
+}
+
+header{
+  background-color: #4290df;
+  color: #fff;
+  padding: 15px;
+  text-align: center;
+  width: 100%;
+  min-height: 65px;
+}
+
+footer{
+  margin-top: 5em;
+  background-color: #2e6fb1;
+  color: #fff;
+  padding: 15px;
+  text-align: center;
+  width: 100%;
+}
+
+a{
+background-color: #063f77;
+padding: 8px 15px;
+color: #fff;
+text-decoration: none;
+margin-right: 12px;
+font-weight: 700;
+}
+
+.btn-inicio{
+  background-color: #063f77;
+  padding: 15px 35px;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+.link-container, #btn-nuevo-post-container{
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+
+}
+.post-links{
+margin-top: 20px;
+}
+
+#welcome-header{
+  font-size: 2.5em;
+}
+
+#btn-nuevo-post, #btn-publicar, .btn-volver, .btn-eliminar, .btn-editar, .btn-ver{
+  padding: 15px 45px;
+  background-color: #063f77;
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  text-decoration: none;
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+}
+#welcome-message{
+  margin: 20px auto;
+  width: 80%;
+  background-color: #f3ecec;
+  padding: 30px;
+  text-align: center;
+  font-size: 18px;
+}
+.post, .post-content{
+  margin: 35px auto;
+  width: 80%;
+  background-color: #f3ecec;
+  padding: 20px;
+  border-bottom: 7px solid #4290df;
+  line-height: 1.8;
+  height: auto;
+}
+
+/* Estilos formulario de publicación */
+#post-contenido{
+  width: 100%;
+  min-height: 500px;
+  font-size: 18px;
+}
+.contenedor-volver{
+  display: flex;
+  justify-content: center;
+}
+.form-container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  padding: 30px;
+}
+
+.form-label{
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.form-group{
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+width: 65%;
+}
+
+.form-input{
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+button:hover, a:hover, input[type="submit"]:hover{
+  background-color: #063f77;
+  opacity: 0.8;
+}

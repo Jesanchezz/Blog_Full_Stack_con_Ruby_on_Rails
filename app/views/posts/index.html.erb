@@ -1,0 +1,26 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Publicaciones" %>
+
+<header>
+  <h1 id="posts-header">Listado de publicaciones</h1>
+</header>
+
+<div id="posts">
+  <% @posts.each do |post| %>
+  <div class="post"> 
+      <%= render post %>
+    <div class="post-links">
+      <%= link_to "Ver publicación", post %>
+      <%= link_to "Editar", edit_post_path(post) %>
+    </div>
+  </div>
+
+  <% end %>
+</div>
+<div id="btn-nuevo-post-container">
+  <%= link_to "Nueva publicación", new_post_path, id:"btn-nuevo-post" %>
+</div>
+<footer>
+  <p>&copy; 2026 Mi Blog. Todos los derechos reservados.</p>
+</footer>

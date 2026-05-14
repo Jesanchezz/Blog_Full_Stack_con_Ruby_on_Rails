@@ -1,0 +1,18 @@
+<% content_for :title, "Nueva publicación" %>
+
+<header>
+  <h1>Nueva publicación</h1>
+</header>
+
+  
+<%= render "form", post: @post %>
+
+<br>
+
+<div class="contenedor-volver">
+  <%= link_to "Volver a publicaciones", posts_path, class:"btn-volver" %>
+</div>
+
+<footer>
+  <p>&copy; 2026 Mi Blog. Todos los derechos reservados.</p>
+</footer>

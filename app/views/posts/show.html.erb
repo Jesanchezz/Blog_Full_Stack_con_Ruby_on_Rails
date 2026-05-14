@@ -1,0 +1,17 @@
+<p style="color: green"><%= notice %></p>
+<header>
+  <h1><%= "Tu publicación: #{@post.titulo}" %></h1>
+</header>
+<div class="post-content">
+  <%= render @post %>
+</div>
+
+<div class="link-container">
+  <%= link_to "Editar", edit_post_path(@post), class:"btn-editar" %>
+  <%= link_to "Regresar a publicaciones", posts_path, class:"btn-volver" %>
+  <%= button_to "Eliminar publicación", @post, method: :delete, confirm: "¿Estás seguro?", class:"btn-eliminar" %>
+</div>
+
+<footer>
+  <p>&copy; 2026 Mi Blog. Todos los derechos reservados.</p>
+</footer>
